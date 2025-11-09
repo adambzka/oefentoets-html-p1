@@ -1,0 +1,98 @@
+.my-grid {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "hd"
+        "nav"
+        "mn"
+        "ft";
+}
+
+.hd {
+    grid-area: hd;
+    background-color: red;
+    color: white;
+    text-align: center;
+}
+
+.nav {
+    grid-area: nav;
+    background-color: darkred;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+}
+.mn {
+    grid-area: mn;
+    color: black;
+    background-color: beige;
+    text-align: center;
+}
+.ft {
+    grid-area: ft;
+    color: white;
+    text-align: center;
+    background-color: red;
+}
+
+.grid-2 {
+     display: grid;
+    grid-template-rows: 1fr auto;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "g1"
+        "g2"
+        "g3"
+        "g4"
+        'g5'
+        'g6';
+}
+
+.g1 {
+    grid-area: g1;
+    border: 1px solid black;
+    border-radius: 5%;
+}
+
+.g2 {
+    grid-area: g2;
+    border: 1px solid black;
+    border-radius: 5%;
+}
+
+.g3 {
+    grid-area: g3;
+    border: 1px solid black;
+    border-radius: 5%;
+}
+
+.g4 {
+    grid-area: g4;
+    border: 1px solid black;
+    border-radius: 5%;
+}
+
+.g5 {
+    grid-area: g5;
+    border: 1px solid black;
+    border-radius: 5%;
+}
+
+.g6 {
+    grid-area: g6;
+    border: 1px solid black;
+    border-radius: 5%;
+}
+
+@media (min-width: 1025px ){
+    .grid-2 {
+        display: grid;
+        grid-template-rows: 1fr auto;
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "g1", "g2"
+        "g3", "g4"
+        'g5', 'g6';
+    }
+}
